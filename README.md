@@ -62,3 +62,4 @@ Spend your first week with the parallel mix knob only, leaving compression and s
 Arturia Bus Force is a product of Arturia. Windows is a trademark of Microsoft Corporation. All product names and trademarks mentioned are the property of their respective owners.
 
 <!-- m:ebb89d7147 -->
+
